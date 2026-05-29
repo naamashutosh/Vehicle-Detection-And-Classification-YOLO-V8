@@ -1,0 +1,13 @@
+{
+  "project": "Vehicle Detection & Classification using YOLOv8",
+  "timeline": "Jan 2026 - Mar 2026",
+  "base_model": "YOLOv8s",
+  "training_environment": "Kaggle GPU",
+  "local_deployment": "VS Code image and video stream inference",
+  "edge_deployment": "NVIDIA Jetson with ONNX/TensorRT FP16 export",
+  "reported_metrics": {
+    "mAP@0.5": 0.89,
+    "fps": "60+",
+    "tensorrt_speedup_over_pytorch": "about 2.5x"
+  }
+}

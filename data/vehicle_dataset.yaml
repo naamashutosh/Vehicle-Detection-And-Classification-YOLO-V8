@@ -1,0 +1,15 @@
+# Update this file to match the dataset uploaded to Kaggle or stored locally.
+path: data/vehicle_dataset
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: car
+  1: bus
+  2: truck
+  3: motorcycle
+  4: bicycle
+  5: van
+  6: auto rickshaw
+  7: ambulance
